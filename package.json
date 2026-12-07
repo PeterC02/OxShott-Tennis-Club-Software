@@ -1,0 +1,27 @@
+{
+  "name": "oxshott-tennis-club-software",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Club night draw, check-in, live scores and leaderboards for Oxshott Tennis Club.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": { "node": ">=18.18" },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.10",
+    "lucide-react": "^0.468.0",
+    "next": "^15.1.0",
+    "pg": "^8.16.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.3.3"
+  }
+}
